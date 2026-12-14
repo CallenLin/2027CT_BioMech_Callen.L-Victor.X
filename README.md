@@ -1,17 +1,13 @@
 # Biomedical Project
 
-## Project Progress in the Moment
-
-<img src="./BioMedical_Mechatronics_Task/images/AccDataSteps! v1.png" width="100%" height="100%" alt="Progress Image of Accumulating Data Proj">
-
+## Project Roadmap
 > [!NOTE]
-> This README section below will be updated later, with 3v2 still updating.
-
-Changes in Iterations:
-1:
-2:
-3:
-3v2:
+> Hello!
+> The project's roadmap has been amemended down to the core requirements after we as a team have reviewed the scope again and made some adjustments,
+>
+> Prior to this, we have been making code for a biomedical arm using only the 6axis accelerometer and had plans to make a custom board to individually control each component of the hand.
+> 
+> After we took some review, we noticed that it was directly off the goal, create a arm that allows someone to be able to rock climb again. This has led to the abandoment of our original plan and allowed us to refocus us towards a Raptor Skyhook Arm design concept where we primarily need a hook that is replacable, rigid and safe.
 
 ## Task Description
 ### Design Situation:
@@ -66,3 +62,7 @@ _High Level Pictorial of RockyVisionary R1:_
 > [Location] [Name] (Libraries)
 
 - I2C 6-axis Grove Accelerometer and Gyroscope (LSM6DS3 and Wire)
+
+
+IOriginal roadmap:
+<img src="./BioMedical_Mechatronics_Task/images/AccDataSteps! v1.png" width="100%" height="100%" alt="Progress Image of Accumulating Data Proj">
