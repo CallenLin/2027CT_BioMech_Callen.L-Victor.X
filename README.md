@@ -22,28 +22,26 @@ Biomedical Engineering is the application of engineering principles to developin
 ### Design Brief:
 Students will design, document, and prototype a Biomedical device specific to a patient’s biomedical needs and personal requirements.
 
-## Profile of Patient
+## More About Aaron
 
-**Aaron**
-Hi, my name is Aaron, and I love to bush walk and rock climb. A few years ago, I was hiking in the Utah Mountains in America when I fell through a crevasse, and a large boulder crushed my arm forearm. Long story short, I now don't have a right arm, making climbing and performing daily activities difficult. Mostly I really miss being able to rock climb.
-
-**What I need is a sports-specific prosthetic so I can climb again!**
+**Who is Aaron?**
+Hi, my name is Aaron, and I love to bush walk and rock climb. A few years ago, I was hiking in the Utah Mountains in America when I fell through a crevasse, and a large boulder crushed my arm forearm. Long story short, I now don't have a right arm, making climbing and performing daily activities difficult. Mostly I really miss being able to rock climb. What I need is a sports-specific prosthetic so I can climb again!
 
 If you would like to know more about what I need, please email me Aaron c/o benjamin.jones21@det.nsw.edu.au
 
-**Summary of Medical notes**
+**A Summary of Aaron's Medical Notes**
 - Mid-section trans-radial amputations of the right arm
 - Amputations due to trauma beyond repair
 - No adherent scar tissue
 - Ulnohumeral joint is healthy and articulates normally
 - Referring Specialist: Ben Jones - benjamin.jones21@det.nsw.edu.au
 
-Notes: [Aaron's Patient Profile File]([./BioMedical_Mechatronics_Task/Patient_Profiles/Aaron.md](https://github.com/TempeHS/TempeHS_Ardunio_Bootcamp/blob/main/BioMedical_Mechatronics_Task/Patient_Profiles/Aaron.md))
+<p>To Patient Profile: https://github.com/TempeHS/TempeHS_Ardunio_Bootcamp/blob/main/BioMedical_Mechatronics_Task/Patient_Profiles/Aaron.md<//p>
 
-## Overview of Project
+## Overview of the Biomedical Arm Project
 
-> [!TIP]
-> The content below is from the Statement of Intent during project, you should take a look at High Level Pictorial and Profile of Patient to quickly understand the goal! :)
+> [!NOTE]
+> We are currently working towards diverging from this to work towards a newer more targetted goal.
 
 RockyVisionary is a biomedical mechanical arm that allows the user to control a prosthetic hand that follows the movement of the elbow. It uses a microcontroller, gyroscope, accelerometer, and motors to detect movement and translate it into controlled actions of the hand. Together, these components aim to create a comfortable and lightweight mechanical arm that responds naturally to the user’s movements.
 
@@ -56,19 +54,18 @@ RockyVisionary will help Aaron work towards fulfilling his goal of rock climbing
 ## High Level Pictorial
 
 > [!NOTE]
-> The image listed below may be changed as we move through iterations :P
+> We are looking to work towards the Raptor Sky Hook and abandoning the hand component of the arm!
 
 _High Level Pictorial of RockyVisionary R1:_
 <img src="./BioMedical_Mechatronics_Task/images/readme.highLevelPictorial.png" width="75%" height="75%" alt="Image of High Level Pictorial with the Raptor Sky Hook and Hand attachments, the arm where attachments attach to with sensor locations and microcontroller.">
 
-## Components
+## Components and Roadmap
 
-> [!TIP]
-> The order we are using in this section to make it readable is listed below in the format of:
-> [Location] [Name] (Libraries)
+> [!WARNING]
+> The contents below are now currently subject to change
 
 - I2C 6-axis Grove Accelerometer and Gyroscope (LSM6DS3 and Wire)
 
 
-IOriginal roadmap:
+Original roadmap:
 <img src="./BioMedical_Mechatronics_Task/images/AccDataSteps! v1.png" width="100%" height="100%" alt="Progress Image of Accumulating Data Proj">
