@@ -7,7 +7,13 @@
 >
 > Prior to this, we have been making code for a biomedical arm using only the 6axis accelerometer and had plans to make a custom board to individually control each component of the hand.
 > 
-> After we took some review, we noticed that it was directly off the goal, create a arm that allows someone to be able to rock climb again. This has led to the abandoment of our original plan and allowed us to refocus us towards a Raptor Skyhook Arm design concept where we primarily need a hook that is replacable, rigid and safe.
+> After we took some review, we noticed that it was directly off the goal, create a arm that allows someone to be able to rock climb again. This has led to the abandoment of our original plan and allowed us to refocus us towards a Raptor Skyhook Arm design concept where we primarily need a hook that is replacable, rigid and safe. This has result in me and my team being put back at square one and resulted in the abandonment of the previous code we made.
+>
+> During the project, me and my team have learnt a lot about C++ being used for Arduino such as optimisations and integrating it with solving real world projects, but unfortunately had to abandon due to the underestimate in difficulty of making the arm.
+>
+> I would like to take full responsibility for our mismatch in the goal, and look forward on what me and my team can do in the upcoming future.
+> 
+> -Callen
 
 ## Task Description
 ### Design Situation:
